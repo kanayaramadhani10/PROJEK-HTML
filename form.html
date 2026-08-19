@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+</head>
+
+<body>
+
+    <h2>Form Pendaftaran Siswa</h2>
+
+    <form>
+
+        <table>
+            <tr>
+                <td><label>Nama Lengkap</label></td>
+                <td>:</td>
+                <td>
+                    <input type="text" placeholder="Masukkan Nama Lengkap" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>NIK</label></td>
+                <td>:</td>
+                <td>
+                    <input type="number">
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <label>Email</label><br>
+        <input type="email"><br><br>
+
+        <label>Password</label><br>
+        <input type="password"><br><br>
+
+        <label>Tanggal Lahir</label><br>
+        <input type="date"><br><br>
+
+        <label>Jenis Kelamin</label><br>
+        <input type="radio" name="jenisKelamin"> Laki-laki
+        <input type="radio" name="jenisKelamin"> Perempuan
+        <br><br>
+
+        <label>Hobi</label><br>
+        <input type="checkbox" name="hobi"> Basket<br>
+        <input type="checkbox" name="hobi"> Futsal<br>
+        <input type="checkbox" name="hobi"> Nonton<br>
+        <input type="checkbox" name="hobi"> Memasak<br>
+        <input type="checkbox" name="hobi"> Membaca
+        <br><br>
+
+        <label>Alamat</label><br>
+        <textarea placeholder="Masukkan Alamat Lengkap"></textarea>
+        <br><br>
+
+        <label>Jurusan</label><br>
+        <select name="jurusan">
+            <option value="tkj">TKJ</option>
+            <option value="rpl">RPL</option>
+            <option value="pg">PG</option>
+        </select>
+        <br><br>
+
+        <label>Upload Foto</label><br>
+        <input type="file">
+        <br><br>
+
+        <button type="submit">Kirim</button>
+
+    </form>
+
+</body>
+</html>
